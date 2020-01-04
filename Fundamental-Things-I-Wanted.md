@@ -3,6 +3,7 @@
 Perceived Advantages:
 1. Scales up an down in Cost with use
 1. I don't have to worry about cost
+1. Easier thank Kubernetes
 
 These are the things I've Wanted in A Serverless Project:
 1. Can develop and test locally on my machine
