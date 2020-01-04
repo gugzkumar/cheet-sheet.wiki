@@ -7,3 +7,5 @@ These are helpful articles and links I found when building and thinking about de
 * https://github.com/jpadilla/pyjwt/issues/359
 * https://github.com/aws-samples/aws-cdk-examples/tree/master/typescript/
 * https://lucasfsantos.com/posts/deploy-react-angular-cloudfront/
+* https://github.com/rpgreen/apilogs
+* https://news.ycombinator.com/item?id=14604644
