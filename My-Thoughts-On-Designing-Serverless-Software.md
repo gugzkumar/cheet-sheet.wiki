@@ -27,3 +27,5 @@ This can be true of any Cloud application.
 - SAM Templates 
 - Iam Permissions
 - Function Warming
+
+### Cloud Watch Logs Suck
