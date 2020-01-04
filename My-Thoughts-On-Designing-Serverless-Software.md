@@ -1,5 +1,3 @@
-# My Thoughts On Designing Serverless Software
-
 ### Local Development is Super Important & So is Version Control
 - Trade off between SAM/Serverless, CDK/Terraform, 
 
