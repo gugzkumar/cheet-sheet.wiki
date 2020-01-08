@@ -13,3 +13,4 @@ These are helpful articles and links I found when building and thinking about de
 * https://mikhail.io/serverless/coldstarts/aws/
 * https://docs.aws.amazon.com/lambda/latest/dg/running-lambda-code.html
 * https://github.com/awslabs/aws-sam-cli/issues/137
+* https://www.sentialabs.io/2018/09/13/API-Gateway-Types-Compared.html
